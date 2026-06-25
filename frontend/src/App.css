@@ -1,0 +1,5 @@
+.App {
+    background: var(--cream);
+    color: var(--ink);
+    min-height: 100vh;
+}

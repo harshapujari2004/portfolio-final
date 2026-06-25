@@ -1,0 +1,182 @@
+{
+  "theme_and_archetype": {
+    "domain": "Portfolio / Personal Brand",
+    "theme": "Dark",
+    "archetype": "Archetype 5: Luxury & Editorial Future",
+    "reasoning": "The user requested a 'bold, colorful, unique' design that surprises them, mixed with a highly analytical/marketing positioning. The 'Dark Editorial' archetype provides a sophisticated, high-end agency feel. Bold, unexpected color accents (Electric Vermilion and Chartreuse) break the conventional corporate mold and convey creative confidence."
+  },
+  "colors": {
+    "background": {
+      "base": "#0A0A0A",
+      "surface": "#141414",
+      "surface_elevated": "#1A1A1A"
+    },
+    "text": {
+      "primary": "#F4F0EA",
+      "secondary": "#A3A3A3",
+      "tertiary": "#666666"
+    },
+    "brand": {
+      "primary": "#FF3B1D",
+      "secondary": "#DFFF00",
+      "accent": "#FF3B1D"
+    },
+    "borders": {
+      "default": "rgba(244, 240, 234, 0.1)",
+      "hover": "rgba(255, 59, 29, 0.5)"
+    },
+    "rules": [
+      "Use Electric Vermilion (#FF3B1D) for CTAs, active states, and highlight words.",
+      "Use Chartreuse (#DFFF00) sparingly as a microscopic accent (e.g., small labels or data points) for a high-contrast 'surprise' element.",
+      "Never use pure white or pure black; stick to the warm cream text and tinted obsidian background."
+    ]
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Clash Display, sans-serif",
+      "body": "Outfit, sans-serif",
+      "accent": "Cormorant Garamond, serif"
+    },
+    "sizes": {
+      "h1": "text-5xl md:text-6xl lg:text-7xl tracking-tighter uppercase font-medium",
+      "h2": "text-3xl md:text-4xl lg:text-5xl tracking-tight uppercase",
+      "h3": "text-2xl md:text-3xl tracking-tight",
+      "h4": "text-xl font-medium",
+      "body": "text-base md:text-lg leading-relaxed",
+      "overline": "text-xs md:text-sm tracking-[0.2em] uppercase font-bold text-[#FF3B1D]"
+    },
+    "rules": [
+      "Do NOT use Inter, Space Grotesk, or Syne.",
+      "Clash Display should be used for massive impact. Use uppercase heavily in headings.",
+      "Cormorant Garamond should be used italicized for 'surprise' contrast words within Clash Display headings (e.g., 'Data-backed <span class=\"font-serif italic lowercase\">creativity</span>').",
+      "Outfit is exclusively for readability in paragraphs and small UI labels."
+    ]
+  },
+  "spacing_and_layout": {
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "section_spacing": "py-24 md:py-32 lg:py-40",
+    "card_padding": "p-8 md:p-12",
+    "grid_patterns": {
+      "bento_marketing": "grid cols-1 md:grid-cols-8 lg:grid-cols-12 gap-6 md:gap-8",
+      "case_studies": "grid cols-1 md:grid-cols-2 gap-8 md:gap-12"
+    },
+    "rules": [
+      "Generous spacing: Let typography breathe.",
+      "Optical alignment: Break strict grids occasionally for editorial asymmetry.",
+      "Bento boxes must have distinct hover states (e.g., border color shift or subtle lift)."
+    ]
+  },
+  "motion_and_interaction": {
+    "libraries": [
+      "framer-motion",
+      "lucide-react",
+      "react-fast-marquee"
+    ],
+    "patterns": {
+      "custom_cursor": "A custom cursor dot that follows the mouse and expands with mix-blend-mode: difference on hover targets.",
+      "scroll_reveals": "Sections fade in and translate up (y: 40) staggered using Framer Motion while scrolling in view.",
+      "marquee": "Massive kinetic text rolling across the screen continuously (e.g., behind the about section or hero).",
+      "hover_effects": "Images scale up slightly (1.05) inside overflow-hidden containers. Text colors shift instantly. Cards receive a subtle inner border glow."
+    }
+  },
+  "sections": [
+    {
+      "name": "Navigation",
+      "layout": "Fixed top, glassmorphism (backdrop-blur-xl bg-[#0A0A0A]/70), z-50.",
+      "content": "Logo ('Harsha.'), Anchor Links (Experience, Fests, Work), 'Download Resume' button CTA."
+    },
+    {
+      "name": "Hero",
+      "layout": "Massive typography overlaying/interacting with the headshot image. Asymmetric composition.",
+      "content": "H1: 'HARSHA PUJARI'. Subtitle: 'Marketing Strategist & Operations Lead'. Tagline: 'Dual specialization. Heavy data-backed analytics. Zero fluff.' CTA: 'View Work'.",
+      "media": "hero_portrait"
+    },
+    {
+      "name": "Kinetic Marquee",
+      "layout": "Full width, zero margins, massive outline typography.",
+      "content": "MARKETING • OPERATIONS • ANALYTICS • BRAND STRATEGY •"
+    },
+    {
+      "name": "About",
+      "layout": "Split layout: Text on left (large typographic statement), Resume image creatively framed on right.",
+      "content": "Positioning as a dual MBA (Marketing + HR) professional with deep operational rigor.",
+      "media": "resume_image"
+    },
+    {
+      "name": "Experience Timeline",
+      "layout": "Vertical progression timeline or dense 2-column bento layout.",
+      "content": "5 Internships: McCann Worldgroup (Account Mgmt - Air India), PMGAsia (Client Servicing - Tata Group), Spinny (Ops), Dar Credit & Capital (Marketing), Axon Outsourcing (HR). Elaborate on narratives and metrics.",
+      "media": "tata_champions_photo, spinny_office_photo"
+    },
+    {
+      "name": "Featured Work Showcase",
+      "layout": "Large cinematic cards for case studies. Image heavy.",
+      "content": "Dedicated space for Canva decks and case studies (e.g., Cafe Jaipur-style projects). Include placeholder external links.",
+      "media": "abstract_texture_1, abstract_texture_2"
+    },
+    {
+      "name": "Fests & Events (Crucial Section)",
+      "layout": "Bento Grid or horizontal scroll to emphasize leadership and scale.",
+      "content": "German Fest 2025 (Organizer, 200+ attendees), Startup JGU 2024 (Coordinator, 500+ attendees), BISWAMIL 2023 (Transport Head, 1000+ attendees), MAGNUS 2022. Heavily emphasize metrics.",
+      "media": "None required, rely on bold typography and color blocking"
+    },
+    {
+      "name": "Skills Cluster",
+      "layout": "Floating tags or a structured grid.",
+      "content": "Marketing, Ops, Analytics, and Tools."
+    },
+    {
+      "name": "Footer / Contact",
+      "layout": "Massive typography, dark contrast.",
+      "content": "H1: 'LET'S BUILD'. Phone: +91 89559 82784. Email: harshapujari1718@gmail.com. LinkedIn link. 'Download Resume' prominent CTA."
+    }
+  ],
+  "media_assets": {
+    "hero_portrait": {
+      "url": "https://customer-assets.emergentagent.com/job_a54080c4-e992-4613-9da3-fe855f014ca0/artifacts/20m4da7b_4E89BAFD-C0EB-4CFA-A81C-665702AEB3FB_1_102_o.jpeg",
+      "description": "Warm cinematic headshot, smiling under cabana lights.",
+      "usage": "Hero section prominent feature."
+    },
+    "tata_champions_photo": {
+      "url": "https://customer-assets.emergentagent.com/job_a54080c4-e992-4613-9da3-fe855f014ca0/artifacts/yz9l1bws_Screenshot%202026-05-25%20at%204.41.59%E2%80%AFPM.png",
+      "description": "Group photo at PMGAsia.",
+      "usage": "Experience section: PMGAsia internship card."
+    },
+    "resume_image": {
+      "url": "https://customer-assets.emergentagent.com/job_a54080c4-e992-4613-9da3-fe855f014ca0/artifacts/gysgxar4_Screenshot%202026-04-24%20at%2011.34.32%E2%80%AFAM.png",
+      "description": "Screenshot of resume formatting.",
+      "usage": "About section or floating visual."
+    },
+    "spinny_office_photo": {
+      "url": "https://customer-assets.emergentagent.com/job_a54080c4-e992-4613-9da3-fe855f014ca0/artifacts/dx4xtsy9_IMG_7636.jpeg",
+      "description": "Spinny office/operations context.",
+      "usage": "Experience section: Spinny internship card."
+    },
+    "resume_pdf": {
+      "url": "https://customer-assets.emergentagent.com/job_a54080c4-e992-4613-9da3-fe855f014ca0/artifacts/e3af1mjb_Harsha%20Pujari%20Resume%202.pdf",
+      "description": "Downloadable PDF Resume.",
+      "usage": "HREF for all 'Download Resume' buttons."
+    },
+    "abstract_texture_1": {
+      "url": "https://images.unsplash.com/photo-1601326167532-d457cd8186cc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGRhcmslMjByZWQlMjBlZGl0b3JpYWwlMjB0ZXh0dXJlfGVufDB8fHx8MTc4MTU5OTIxMnww&ixlib=rb-4.1.0&q=85",
+      "description": "Red and black abstract painting texture.",
+      "usage": "Case study card background or section transition."
+    },
+    "abstract_texture_2": {
+      "url": "https://images.unsplash.com/photo-1542966336-22953b5f7404?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRhcmslMjByZWQlMjBlZGl0b3JpYWwlMjB0ZXh0dXJlfGVufDB8fHx8MTc4MTU5OTIxMnww&ixlib=rb-4.1.0&q=85",
+      "description": "Red and black floral/textile texture.",
+      "usage": "Featured work presentation background."
+    }
+  },
+  "accessibility_and_testing": {
+    "test_attributes": "All interactive elements, buttons, and section wrappers must have `data-testid` attributes (e.g., `data-testid=\"download-resume-btn\"`, `data-testid=\"experience-card-spinny\"`).",
+    "contrast": "Ensure Vermilion text meets APCA contrast standards over dark backgrounds. Use text-shadow if layered over images."
+  },
+  "instructions_to_main_agent": [
+    "Install required dependencies: framer-motion, lucide-react, react-fast-marquee.",
+    "Implement a globally accessible Custom Cursor component that tracks mouse position and uses Framer Motion for smooth trailing.",
+    "Import custom fonts (Clash Display, Outfit, Cormorant Garamond) from Google Fonts or Fontshare in index.css.",
+    "Follow the JSON structure to build a highly kinematic, dark-themed, single-page portfolio.",
+    "Bind the resume_pdf URL strictly to any 'Download Resume' CTA."
+  ]
+}
